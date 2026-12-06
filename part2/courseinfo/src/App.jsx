@@ -17,10 +17,12 @@ const Content = ({parts}) => {
 const Course = ({course}) => {
   const name = course.name
   const parts = course.parts
-  return (
+  const total = parts.reduce((sum,part) => sum + part.exercises,0) 
+    return (
     <div>
        <Header name={name} />
        <Content parts={parts}/>
+       <p> Total of {total} exercises</p>
     </div>
   )
 }
@@ -39,4 +41,4 @@ const App = () => {
   return <Course course={course} />
 }
 
-export default App
+export default App  
