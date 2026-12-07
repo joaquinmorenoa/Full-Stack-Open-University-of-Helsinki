@@ -17,4 +17,4 @@ Joaquin Moreno
 | --- | --- | --- |
 | part0 | 0.4 to 0.6 (diagrams) | Done |
 | part1 | 1.1 to 1.5 (courseinfo), 1.6 to 1.14 (unicafe, anecdotes) | Done |
-| part2 | 2.1 and 2.2 done (courseinfo, Course component, total with reduce) | In progress |
+| part2 | 2.1 to 2.4 done (courseinfo: Course component, total with reduce, multiple courses) | In progress |
