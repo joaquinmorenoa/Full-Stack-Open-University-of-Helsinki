@@ -17,4 +17,6 @@ Joaquin Moreno
 | --- | --- | --- |
 | part0 | 0.4 to 0.6 (diagrams) | Done |
 | part1 | 1.1 to 1.5 (courseinfo), 1.6 to 1.14 (unicafe, anecdotes) | Done |
-| part2 | 2.1 to 2.9 (courseinfo: Done, PhoneBook in progress) | in progress |
+| part2 | 2.1 to 2.10 (courseinfo: Done, PhoneBook 2.11 in progress) | in progress |
+
+Date 8/12/2026
