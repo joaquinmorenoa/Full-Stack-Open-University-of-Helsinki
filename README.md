@@ -17,4 +17,4 @@ Joaquin Moreno
 | --- | --- | --- |
 | part0 | 0.4 to 0.6 (diagrams) | Done |
 | part1 | 1.1 to 1.5 (courseinfo), 1.6 to 1.14 (unicafe, anecdotes) | Done |
-| part2 | 2.1 to 2.6 (courseinfo: Done, PhoneBook in progress) |
+| part2 | 2.1 to 2.8 (courseinfo: Done, PhoneBook in progress) |
