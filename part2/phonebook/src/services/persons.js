@@ -15,4 +15,13 @@ const create = (newObject) => {
     const request = axios.post(baseurl, newObject)
     return request.then(response=>response.data)}
 
-export default {getAll, create}
+
+// DELETE a person
+
+const deletePerson = (id) =>{
+    const request = axios.delete(`${baseurl}/${id}`)
+    return request.then(response => response.data)
+}
+
+
+export default {getAll, create, deletePerson}

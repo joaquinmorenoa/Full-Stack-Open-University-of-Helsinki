@@ -32,6 +32,18 @@ const App = () => {
     setSearch(event.target.value)
   }
 
+
+  const handleDelete = (person) => {
+    if (window.confirm(`Delete ${person.name}?`)) {
+      personService.deletePerson(person.id).then(() => {
+        setPersons(persons.filter(p => p.id !== person.id))
+      })
+    } else {
+      console.log(`${person.name} was not deleted`)
+    }
+  }
+
+
   const personToShow = persons.filter(person => person.name.toLowerCase().includes(search.toLowerCase()))
 
 
@@ -59,7 +71,7 @@ const App = () => {
       <Filter value={search} onChange={handleSearchChange}/>
       <PersonForm onSubmit={addPerson} name={newName} onNameChange={handleNameChange} number={newNumber} onNumberChange={handleNumberChange}/>
       <h2>Numbers</h2>
-      <Persons persons={personToShow} />
+      <Persons persons={personToShow} handleDelete={handleDelete} />
       
     </div>
   )
