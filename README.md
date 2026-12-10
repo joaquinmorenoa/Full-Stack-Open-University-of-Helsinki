@@ -1,12 +1,14 @@
 # Full Stack Open
 
 Exercises for the Full Stack Open course by University of Helsinki.
-https://fullstackopen.com/
+<https://fullstackopen.com/>
 
 ## Author
+
 Joaquin Moreno
 
 ## Structure
+
 - part0 - Fundamentals of Web apps
 - part1 - Introduction to React
 - part2 - Communicating with server
@@ -17,6 +19,6 @@ Joaquin Moreno
 | --- | --- | --- |
 | part0 | 0.4 to 0.6 (diagrams) | Done |
 | part1 | 1.1 to 1.5 (courseinfo), 1.6 to 1.14 (unicafe, anecdotes) | Done |
-| part2 | 2.1 to 2.11 (courseinfo: Done, PhoneBook: 2.11 in progress) | in progress |
+| part2 | 2.1 to 2.13 (courseinfo: Done, PhoneBook: 2.13 in progress) | in progress |
 
-Date 9/12/2026
+Date 10/12/2026
